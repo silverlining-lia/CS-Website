@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Sitemap</title>
+</head>
+<body>
+<style>
+body{margin:0}
+</style>
+<div style="width:1480px;max-width:100%;box-sizing:border-box;padding:40px;font-family:Inter, system-ui, -apple-system, 'Segoe UI', sans-serif;color:#1f2328;background:#fff">
+<h1 style="margin:0;font-size:32px">Site map</h1>
+<p style="margin:8px 0 24px;font-size:15px;color:#59606a">Eight top-level pages, aligned with the current website wireframe.</p>
+<div style="display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:12px;align-items:start">
+<div style="border:1.5px solid #2b2f36;border-radius:6px;padding:14px;background:#fff"><h2 style="margin:0 0 10px;font-size:18px">Home</h2><ul style="margin:0;padding-left:17px;font-size:13px;line-height:1.65;color:#1f2328"><li>Hero image</li><li>Education doughnut: Undergraduate, Graduate and Doctoral, Colloquiums, Research, Centres at Ashoka</li><li>HOD message</li><li>Stories from within the Red Bricks</li><li>Vision</li><li>Department in Numbers</li><li>Mission</li><li>Spotlight on Ashoka</li></ul></div>
+<div style="border:1.5px solid #2b2f36;border-radius:6px;padding:14px;background:#fff"><h2 style="margin:0 0 10px;font-size:18px">About</h2><ul style="margin:0;padding-left:17px;font-size:13px;line-height:1.65;color:#1f2328"><li>Overview</li><li>Vision and mission</li><li>Department at a glance</li><li>From the Desk of the HoD</li><li>Vachani School of Computing (VSAC)</li><li>Board of Studies</li><li>Infrastructure and facilities</li><li>Research centres</li></ul></div>
+<div style="border:1.5px solid #2b2f36;border-radius:6px;padding:14px;background:#fff"><h2 style="margin:0 0 10px;font-size:18px">People</h2><ul style="margin:0;padding-left:17px;font-size:13px;line-height:1.65;color:#1f2328"><li>Faculty: all faculty, by research</li><li>Postdoctoral Fellows: current and former</li><li>Research Scholars: current and graduated</li><li>Staff: current and prior personnel</li></ul></div>
+<div style="border:1.5px solid #2b2f36;border-radius:6px;padding:14px;background:#fff"><h2 style="margin:0 0 10px;font-size:18px">Research</h2><ul style="margin:0;padding-left:17px;font-size:13px;line-height:1.65;color:#1f2328"><li>Research areas</li><li>Research outputs: publications, patents, products</li><li>Research ecosystem</li><li>Distinctions and engagements: invited lectures, recognitions, media features</li><li>Extramurals</li><li>Funded projects and labs</li></ul></div>
+<div style="border:1.5px solid #2b2f36;border-radius:6px;padding:14px;background:#fff"><h2 style="margin:0 0 10px;font-size:18px">Programmes</h2><ul style="margin:0;padding-left:17px;font-size:13px;line-height:1.65;color:#1f2328"><li>Undergraduate</li><li>Majors, minors and concentrations</li><li>Course descriptions</li><li>Graduate</li><li>Doctoral</li><li>Programme details and graduation requirements</li></ul></div>
+<div style="border:1.5px solid #2b2f36;border-radius:6px;padding:14px;background:#fff"><h2 style="margin:0 0 10px;font-size:18px">Community</h2><ul style="margin:0;padding-left:17px;font-size:13px;line-height:1.65;color:#1f2328"><li>Awards and distinctions; publications and patents; undergraduate student work (theses and student voices)</li><li>Societies and student bodies</li><li>Alumni</li></ul></div>
+<div style="border:1.5px solid #2b2f36;border-radius:6px;padding:14px;background:#fff"><h2 style="margin:0 0 10px;font-size:18px">Events</h2><ul style="margin:0 0 14px;padding-left:17px;font-size:13px;line-height:1.65;color:#1f2328"><li>Events: upcoming and past</li><li>Colloquia: upcoming and past</li></ul><h2 style="margin:0 0 10px;font-size:18px">Admissions</h2><ul style="margin:0;padding-left:17px;font-size:13px;line-height:1.65;color:#1f2328"><li>Undergraduate</li><li>Graduate</li><li>PhD</li><li>Postdoctoral Fellowship</li><li>FAQs</li><li>Contact form and details</li></ul></div>
+</div>
+<div style="margin-top:24px;border:1px solid #d9b100;background:#fff4c2;color:#5c4500;border-radius:4px;padding:12px 16px;font-size:14px;line-height:1.5">Items such as non-public data, update processes, student-built tools (including Better AMS), and a possible alumni registry remain outside the current wireframe scope.</div>
+</div>
+<script>(function(){
+function init(){
+ const sidebars=[...document.querySelectorAll('.research-sidebar,.about-index,.people-sidebar,.programmes-index,.programme-index,.community-index,.admissions-index,[data-community-layout]')];
+ const togglers=[...document.querySelectorAll('[data-research-group],[data-group],[data-about-overview],[data-programme-target],[data-community-tab][aria-expanded],[aria-controls][aria-expanded]')];
+ function panelFor(button){
+  const id=button.getAttribute('aria-controls'); if(id)return document.getElementById(id);
+  if(button.dataset.researchGroup)return document.querySelector('[data-research-subnav="'+button.dataset.researchGroup+'"]');
+  if(button.dataset.group)return document.querySelector('[data-subnav="'+button.dataset.group+'"]');
+  if(button.hasAttribute('data-about-overview'))return document.querySelector('[data-about-subnav]');
+  if(button.dataset.programmeTarget)return document.querySelector('[data-subnav="'+button.dataset.programmeTarget+'"]');
+  if(button.dataset.communityTab==='students')return document.querySelector('[data-student-subnav]');
+  return null;
+ }
+ function close(button){const panel=panelFor(button);button.setAttribute('aria-expanded','false');if(panel)panel.hidden=true;}
+ function open(button){const panel=panelFor(button);button.setAttribute('aria-expanded','true');if(panel)panel.hidden=false;}
+ // Start with every dropdown closed. Subcategory clicks never close their parent.
+ togglers.forEach(close);
+ sidebars.forEach(side=>side.addEventListener('click',event=>{
+  const button=event.target.closest('button');
+  if(!button||!side.contains(button))return;
+  // A click inside a subcategory panel keeps its parent dropdown open.
+  if(button.closest('[data-research-subnav],.about-subnav,[data-about-subnav],[data-subnav],.programme-subnav,[data-student-subnav]'))return;
+  const isDropdownHeading=togglers.includes(button);
+  if(isDropdownHeading){
+   const wasOpen=button.getAttribute('aria-expanded')==='true';
+   togglers.forEach(other=>{if(other!==button)close(other)});
+   if(wasOpen)close(button);else open(button);
+   event.preventDefault(); event.stopImmediatePropagation(); return;
+  }
+  // Selecting a different top-level heading closes all dropdowns.
+  togglers.forEach(close);
+ },true));
+}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
+})();</script></body>
+</html>

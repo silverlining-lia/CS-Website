@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Events</title>
+<style>
+.research-sidebar button,.about-index button,.people-sidebar button,.programmes-index button,.programme-index button,.community-index button,.admissions-index button{font-family:Inter,system-ui,-apple-system,'Segoe UI',sans-serif!important;font-size:15px!important;line-height:1.4!important;font-weight:600!important;padding:10px 12px!important;border-radius:5px!important;box-sizing:border-box}
+.research-sidebar [data-research-subnav],.about-subnav,.people-sidebar [data-subnav],.programme-subnav,[data-student-subnav]{padding-top:2px!important;padding-bottom:8px!important}
+.research-sidebar [data-research-subnav] button,.about-subnav button,.people-sidebar [data-subnav] button,.programme-subnav button,[data-student-subnav] button{font-size:14px!important;font-weight:500!important;padding:8px 12px!important}
+</style></head>
+<body>
+<style>
+body{margin:0}
+a:focus-visible,button:focus-visible{outline:3px solid #2f5fd0;outline-offset:2px}
+[data-community-tab][aria-pressed="true"]{color:#1f2328!important;border-bottom-color:#2b2f36!important}
+[data-community-tab][aria-pressed="false"]{color:#59606a!important;border-bottom-color:transparent!important}
+[data-community-tab]:hover{color:#1f2328!important}
+
+.community-layout{display:flex!important;flex-direction:row!important;align-items:flex-start!important;gap:36px!important;width:100%!important;max-width:100%!important}
+.community-sidebar{position:sticky!important;top:20px!important;align-self:flex-start!important;flex:0 0 250px!important;width:250px!important;min-width:250px!important;max-width:250px!important;box-sizing:border-box!important}
+.community-sidebar button[aria-pressed="true"]{background:#eef0f2!important;border-color:#d7dbe0!important;color:#1f2328!important}
+.community-sidebar button[aria-pressed="false"]{background:transparent!important;color:#30363d!important}
+.community-sidebar button:hover{background:#f5f6f7!important}
+.community-content{flex:1 1 0%!important;min-width:0!important;width:calc(100% - 286px)!important;max-width:none!important}
+.community-content>[data-community-panel]{width:100%!important;max-width:none!important;box-sizing:border-box!important}
+@media(max-width:700px){.community-layout{flex-direction:column!important}.community-sidebar{position:relative!important;top:auto!important;flex:0 0 auto!important;width:100%!important;min-width:0!important;max-width:none!important}.community-content{width:100%!important;flex:1 1 auto!important}}
+
+/* Shared left-index formatting: matched to Research.html */
+.about-index,.admissions-index,.community-sidebar,.people-sidebar,.programmes-index,.programme-index,.research-sidebar {
+  box-sizing:border-box!important; flex:0 0 250px!important; width:250px!important;
+  min-width:250px!important; max-width:250px!important;
+  border:1px solid #d7dbe0!important; border-radius:6px!important;
+  padding:10px!important; background:#fff!important;
+  font-family:Inter,system-ui,-apple-system,'Segoe UI',sans-serif!important;
+}
+.about-index nav,.admissions-index nav { gap:2px!important; }
+.about-index button,.admissions-index button,.community-sidebar button,
+.people-sidebar button,.programmes-index button,.programme-index button,.research-sidebar button {
+  box-sizing:border-box!important; width:100%!important; min-height:0!important;
+  font-family:Inter,system-ui,-apple-system,'Segoe UI',sans-serif!important;
+  font-size:15px!important; font-weight:600!important; line-height:1.4!important;
+  padding:10px 12px!important; margin:2px 0!important; border-radius:5px!important;
+}
+.about-subnav button,.people-sidebar .people-subitem,.programme-subnav button,
+[data-student-subnav] button,[data-research-subnav] button {
+  font-family:Inter,system-ui,-apple-system,'Segoe UI',sans-serif!important;
+  font-size:14px!important; font-weight:500!important; line-height:1.4!important;
+  padding:8px 12px!important;
+}
+.about-subnav,[data-student-subnav],[data-research-subnav],.programme-subnav {
+  padding:2px 0 8px 18px!important; margin-left:18px!important;
+  border-left:2px solid #c8cdd3!important;
+}
+@media(max-width:760px){
+ .about-index,.admissions-index,.community-sidebar,.people-sidebar,.programmes-index,.programme-index,.research-sidebar {
+  flex:0 0 auto!important;width:100%!important;min-width:0!important;max-width:none!important;
+ }
+}
+</style>
+<div style="font-family:Inter, system-ui, -apple-system, 'Segoe UI', sans-serif;color:#1f2328;background:#fff;min-width:0">
+<div style="background:#2b2f36;color:#fff;font-size:12px;letter-spacing:.06em;text-transform:uppercase;padding:6px 32px">Wireframe · Events · grey boxes are placeholders, yellow tags are build notes</div><header style="border-bottom:1px solid #b9bfc6;background:#fff"><div style="max-width:1120px;margin:0 auto;padding:12px 32px;display:flex;flex-wrap:wrap;gap:8px 32px;align-items:center;justify-content:space-between"><a href="index.html" style="display:flex;gap:12px;align-items:center;text-decoration:none;color:#1f2328"><div style="width:44px;height:44px;background:#dde0e4;display:flex;align-items:center;justify-content:center;font-size:11px;color:#59606a">Logo</div><strong style="font-size:17px">Department of Computer Science</strong></a><nav aria-label="Primary" style="display:flex;flex-wrap:wrap;gap:0 24px"><a href="index.html" style="display:inline-flex;align-items:center;min-height:44px;padding:0 4px;color:#1f2328;text-decoration:none;font-size:15px;font-weight:500;border-bottom:3px solid transparent">Home</a><a href="About.html" style="display:inline-flex;align-items:center;min-height:44px;padding:0 4px;color:#1f2328;text-decoration:none;font-size:15px;font-weight:500;border-bottom:3px solid transparent">About</a><a href="People.html" style="display:inline-flex;align-items:center;min-height:44px;padding:0 4px;color:#1f2328;text-decoration:none;font-size:15px;font-weight:500;border-bottom:3px solid transparent">People</a><a href="Research.html" style="display:inline-flex;align-items:center;min-height:44px;padding:0 4px;color:#1f2328;text-decoration:none;font-size:15px;font-weight:500;border-bottom:3px solid transparent">Research</a><a href="Programmes.html" style="display:inline-flex;align-items:center;min-height:44px;padding:0 4px;color:#1f2328;text-decoration:none;font-size:15px;font-weight:500;border-bottom:3px solid transparent">Programmes</a><a href="Community.html" style="display:inline-flex;align-items:center;min-height:44px;padding:0 4px;color:#1f2328;text-decoration:none;font-size:15px;font-weight:500;border-bottom:3px solid transparent">Community</a><a href="Events.html" style="display:inline-flex;align-items:center;min-height:44px;padding:0 4px;color:#1f2328;text-decoration:none;font-size:15px;font-weight:700;border-bottom:3px solid #2b2f36" aria-current="page">Events</a><a href="Admissions.html" style="display:inline-flex;align-items:center;min-height:44px;padding:0 4px;color:#1f2328;text-decoration:none;font-size:15px;font-weight:500;border-bottom:3px solid transparent">Admissions</a></nav></div></header><div class="department-photo-banner" role="img" aria-label="Department page banner image placeholder" data-picture-slot style="height:250px;min-height:250px;width:100%;box-sizing:border-box;background:#dde0e4;color:#59606a;display:flex;align-items:center;justify-content:center;text-align:center;font-size:14px">Department photo banner · 250px</div>
+<main style="max-width:1120px;margin:0 auto;padding:40px 32px 0">
+<h1 style="margin:0;font-size:40px;line-height:1.15;color:#1f2328">Events</h1>
+<p style="margin:10px 0 0;font-size:17px;line-height:1.55;color:#59606a;max-width:760px">Department events and colloquia.</p>
+<div class="community-layout" data-community-layout style="display:flex;flex-direction:row;align-items:flex-start;gap:36px;width:100%;max-width:100%;margin-top:24px">
+<aside class="community-sidebar" aria-label="Events section index" style="position:sticky;top:20px;align-self:flex-start;flex:0 0 250px;width:250px;min-width:250px;max-width:250px;box-sizing:border-box;border:1px solid #d7dbe0;border-radius:6px;padding:10px;background:#fff">
+<div style="padding:8px 12px 10px;color:#7a818a;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase">Events</div>
+<button type="button" data-community-tab="events" aria-pressed="true" style="display:flex;align-items:center;width:100%;text-align:left;padding:11px 12px;margin:2px 0;border-radius:5px;color:#30363d;font:inherit;font-size:15px;font-weight:600;border:1px solid transparent;background:transparent;cursor:pointer">Events</button>
+<button type="button" data-community-tab="colloquia" aria-pressed="false" style="display:flex;align-items:center;width:100%;text-align:left;padding:11px 12px;margin:2px 0;border-radius:5px;color:#30363d;font:inherit;font-size:15px;font-weight:600;border:1px solid transparent;background:transparent;cursor:pointer">Colloquia</button>
+</aside>
+<div class="community-content" style="flex:1 1 0%;min-width:0;width:calc(100% - 286px);max-width:none">
+<section id="events" data-community-panel="events" style="display:none;padding:40px 0;border-top:1px solid #b9bfc6"><h2 style="margin:0;font-size:26px;line-height:1.25;color:#1f2328">Events</h2><p style="margin:6px 0 0;font-size:15px;line-height:1.5;color:#59606a;max-width:720px">Internal activities and events organised by the department.</p><div class="community-subtabs" role="group" aria-label="Event period" style="display:flex;gap:12px;flex-wrap:wrap;margin:24px 0 0;padding-bottom:12px;border-bottom:1px solid #b9bfc6"><button type="button" data-event-period="upcoming" aria-pressed="true" style="padding:10px 18px;border:1px solid #2b2f36;border-radius:6px;background:#2b2f36;color:#fff;font:inherit;font-weight:600;cursor:pointer">Upcoming</button><button type="button" data-event-period="past" aria-pressed="false" style="padding:10px 18px;border:1px solid #b9bfc6;border-radius:6px;background:#fff;color:#30363d;font:inherit;font-weight:600;cursor:pointer">Past</button></div><div data-event-panel="upcoming" style="margin-top:20px"><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px"><article style="border:1px solid #b9bfc6;border-radius:6px;padding:16px;background:#fff"><span style="font-size:12px;color:#59606a">Sample upcoming event</span><h3 style="margin:8px 0;font-size:17px">[Upcoming event title]</h3><p style="margin:0;color:#59606a;font-size:14px">[Date · venue · short description]</p></article><article style="border:1px solid #b9bfc6;border-radius:6px;padding:16px;background:#fff"><span style="font-size:12px;color:#59606a">Sample upcoming event</span><h3 style="margin:8px 0;font-size:17px">[Workshop or department event]</h3><p style="margin:0;color:#59606a;font-size:14px">[Date · venue · registration link]</p></article></div></div><div data-event-panel="past" style="display:none;margin-top:20px"><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px"><article style="border:1px solid #b9bfc6;border-radius:6px;padding:16px;background:#fff"><span style="font-size:12px;color:#59606a">Sample past event</span><h3 style="margin:8px 0;font-size:17px">[Past event title]</h3><p style="margin:0;color:#59606a;font-size:14px">[Date · speakers · summary or photos]</p></article><article style="border:1px solid #b9bfc6;border-radius:6px;padding:16px;background:#fff"><span style="font-size:12px;color:#59606a">Sample past event</span><h3 style="margin:8px 0;font-size:17px">[Past event title]</h3><p style="margin:0;color:#59606a;font-size:14px">[Date · highlights · event recap]</p></article></div></div><div style="display:block;background:#fff4c2;color:#5c4500;border:1px solid #d9b100;border-radius:4px;padding:8px 12px;font-size:13px;line-height:1.45;margin:18px 0 0">Note · Events and activities data is still being collected. Events organised by VSAC are noted under the VSAC section.</div></section>
+<section id="colloquia" data-community-panel="colloquia" style="display:none;padding:40px 0;border-top:1px solid #b9bfc6"><h2 style="margin:0;font-size:26px;line-height:1.25;color:#1f2328">Colloquia</h2><p style="margin:6px 0 0;font-size:15px;line-height:1.5;color:#59606a;max-width:720px">Department colloquia and invited academic talks.</p><div class="community-subtabs" role="group" aria-label="Colloquium period" style="display:flex;gap:12px;flex-wrap:wrap;margin:24px 0 0;padding-bottom:12px;border-bottom:1px solid #b9bfc6"><button type="button" data-colloquium-period="upcoming" aria-pressed="true" style="padding:10px 18px;border:1px solid #2b2f36;border-radius:6px;background:#2b2f36;color:#fff;font:inherit;font-weight:600;cursor:pointer">Upcoming</button><button type="button" data-colloquium-period="past" aria-pressed="false" style="padding:10px 18px;border:1px solid #b9bfc6;border-radius:6px;background:#fff;color:#30363d;font:inherit;font-weight:600;cursor:pointer">Past</button></div><div data-colloquium-panel="upcoming" style="margin-top:20px"><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px"><article style="border:1px solid #b9bfc6;border-radius:6px;padding:16px;background:#fff"><span style="font-size:12px;color:#59606a">Sample upcoming colloquium</span><h3 style="margin:8px 0;font-size:17px">[Speaker name]</h3><p style="margin:0;color:#59606a;font-size:14px">[Affiliation · talk title · date and time]</p></article></div></div><div data-colloquium-panel="past" style="display:none;margin-top:20px"><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px"><article style="border:1px solid #b9bfc6;border-radius:6px;padding:16px;background:#fff"><span style="font-size:12px;color:#59606a">Sample past colloquium</span><h3 style="margin:8px 0;font-size:17px">[Speaker name]</h3><p style="margin:0;color:#59606a;font-size:14px">[Affiliation · talk title · date · recording or abstract]</p></article><article style="border:1px solid #b9bfc6;border-radius:6px;padding:16px;background:#fff"><span style="font-size:12px;color:#59606a">Sample past colloquium</span><h3 style="margin:8px 0;font-size:17px">[Speaker name]</h3><p style="margin:0;color:#59606a;font-size:14px">[Affiliation · talk title · date · recording or abstract]</p></article></div></div></section>
+</div>
+</div>
+</main>
+<footer style="background:#eef0f2;border-top:1px solid #b9bfc6;margin-top:24px"><div style="max-width:1120px;margin:0 auto;padding:32px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px;font-size:14px;color:#59606a;line-height:1.6"><div><strong style="color:#1f2328">Department of Computer Science</strong><br>Ashoka University<br>[Address · email · phone]</div><div><strong style="color:#1f2328">Explore</strong><br>About · Academics · People<br>Research · Community</div><div><strong style="color:#1f2328">Follow</strong><br>LinkedIn · Instagram<br>Ashoka Reflections (university news)</div><div><strong style="color:#1f2328">Quick links</strong><br>Colloquium schedule<br>Faculty publications (cumulative list)</div></div></footer>
+</div>
+<script>
+(function(){
+  function init(){
+    const root=document.querySelector('[data-community-layout]');
+    if(!root||root.dataset.ready)return;
+    root.dataset.ready='1';
+    const tabs=Array.from(root.querySelectorAll('[data-community-tab]'));
+    const panels=Array.from(root.querySelectorAll('[data-community-panel]'));
+    function bindPeriodTabs(buttonSelector,panelSelector){
+      const buttons=Array.from(root.querySelectorAll(buttonSelector));
+      const subpanels=Array.from(root.querySelectorAll(panelSelector));
+      buttons.forEach(button=>button.addEventListener('click',()=>{
+        const value=button.dataset.eventPeriod||button.dataset.colloquiumPeriod;
+        buttons.forEach(item=>{const active=item===button;item.setAttribute('aria-pressed',String(active));item.style.background=active?'#2b2f36':'#fff';item.style.color=active?'#fff':'#30363d';item.style.borderColor=active?'#2b2f36':'#b9bfc6';});
+        subpanels.forEach(panel=>panel.style.display=(panel.dataset.eventPanel||panel.dataset.colloquiumPanel)===value?'block':'none');
+      }));
+    }
+    bindPeriodTabs('[data-event-period]','[data-event-panel]');
+    bindPeriodTabs('[data-colloquium-period]','[data-colloquium-panel]');
+    function show(name){
+      tabs.forEach(t=>{const on=t.dataset.communityTab===name;t.setAttribute('aria-pressed',String(on));t.style.background=on?'#eef0f2':'transparent';t.style.color=on?'#1f2328':'#30363d';});
+      panels.forEach(p=>p.style.display=p.dataset.communityPanel===name?'block':'none');
+    }
+    tabs.forEach(t=>t.addEventListener('click',()=>show(t.dataset.communityTab)));
+    show((location.hash||'').replace('#','')==='colloquia'?'colloquia':'events');
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
+})();
+</script>
+</body>
+</html>
